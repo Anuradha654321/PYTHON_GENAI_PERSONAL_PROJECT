@@ -1,6 +1,6 @@
 # Python Code-Quality & Documentation Analyzer
 
-LINK:    https://project-7ljwksayvckfucwxztt4ce.streamlit.app/    ||    bit.ly/ai_assist_quality_analyzer
+LINK:    https://project-7ljwksayvckfucwxztt4ce.streamlit.app/    ||    https://bit.ly/ai_assist_quality_analyzer
 
 A developer utility that scans Python source files and produces a code-quality and
 documentation report. It counts functions, classes and imports, flags missing docstrings
