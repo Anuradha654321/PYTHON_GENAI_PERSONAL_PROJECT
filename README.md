@@ -3,7 +3,7 @@
 LINK:    https://project-7ljwksayvckfucwxztt4ce.streamlit.app/    ||    bit.ly/ai_assist_quality_analyzer
 
 A developer utility that scans Python source files and produces a code-quality and
-documentation report. It counts functions, classes and imports, flags missing docstrings,
+documentation report. It counts functions, classes and imports, flags missing docstrings
 missing type hints and a few simple quality issues, scores each file, and gives improvement
 suggestions. A Streamlit dashboard shows the results with Plotly gauges and lets you download
 the text report. Tests are written in [Gauge](https://gauge.org) (Python).
